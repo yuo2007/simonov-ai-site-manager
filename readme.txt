@@ -64,7 +64,7 @@ WordPress 5.8 or newer and PHP 7.0 or newer. Everything works the same on old an
 
 1. Install from Plugins → Add New, or copy the `simonov-ai-site-manager` folder to `wp-content/plugins/` and activate it.
 2. Make sure Settings → Permalinks is set to any option other than "Plain".
-3. Go to Settings → Simonov AI Site Manager, tick "Accept MCP requests" and save.
+3. Open **AI Site Manager** in the admin menu, tick "Accept MCP requests" and save.
 
 The settings page shows your **MCP endpoint URL**. It is always your site address followed by `/wp-json/wp-mcp/v1/mcp`:
 
@@ -127,7 +127,7 @@ Step-by-step instructions for claude.ai, ChatGPT, Claude Code and token-based cl
 
 = What address do I paste into the client? =
 
-The full MCP endpoint URL from Settings → Simonov AI Site Manager, e.g. `https://example.com/wp-json/wp-mcp/v1/mcp`. Pasting only the domain does not work.
+The full MCP endpoint URL from the **AI Site Manager** page in the admin menu, e.g. `https://example.com/wp-json/wp-mcp/v1/mcp`. Pasting only the domain does not work.
 
 = The client signs in, then says the server refused its request =
 

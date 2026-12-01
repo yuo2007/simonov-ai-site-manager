@@ -74,6 +74,7 @@ final class Plugin {
 		$this->oauth = new OAuth();
 		$this->oauth->register();
 
+		add_action( 'init', array( $this, 'load_textdomain' ) );
 		add_action( 'plugins_loaded', array( $this, 'register_tools' ), 20 );
 		add_action( 'rest_api_init', array( $this, 'register_routes' ) );
 
@@ -82,6 +83,14 @@ final class Plugin {
 		}
 
 		register_activation_hook( WPMCP_FILE, array( __CLASS__, 'activate' ) );
+	}
+
+	/**
+	 * Translations bundled in languages/. Language packs from translate.wordpress.org,
+	 * when they exist, live in wp-content/languages and take precedence.
+	 */
+	public function load_textdomain() {
+		load_plugin_textdomain( 'simonov-ai-site-manager', false, dirname( WPMCP_BASENAME ) . '/languages' );
 	}
 
 	/**

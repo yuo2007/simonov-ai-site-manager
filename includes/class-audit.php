@@ -92,6 +92,42 @@ class Audit {
 		);
 
 		update_option( self::OPTION, array_slice( $entries, 0, self::MAX ), false );
+
+		if ( 'ok' === $outcome ) {
+			$this->count_success();
+		}
+	}
+
+	/**
+	 * Option holding lifetime usage counters (not the log itself).
+	 */
+	const STATS_OPTION = 'wpmcp_stats';
+
+	/**
+	 * Count a successful call. The log keeps only the last MAX entries, so
+	 * "has this site really been using the plugin" needs its own counter —
+	 * the admin uses it to decide when asking for a review is fair.
+	 */
+	private function count_success() {
+		$stats = $this->stats();
+		++$stats['ok_calls'];
+		if ( ! $stats['first_ok'] ) {
+			$stats['first_ok'] = time();
+		}
+		update_option( self::STATS_OPTION, $stats, false );
+	}
+
+	/**
+	 * Lifetime usage counters.
+	 *
+	 * @return array{ok_calls:int,first_ok:int}
+	 */
+	public function stats() {
+		$stats = (array) get_option( self::STATS_OPTION, array() );
+		return array(
+			'ok_calls' => (int) ( $stats['ok_calls'] ?? 0 ),
+			'first_ok' => (int) ( $stats['first_ok'] ?? 0 ),
+		);
 	}
 
 	/**

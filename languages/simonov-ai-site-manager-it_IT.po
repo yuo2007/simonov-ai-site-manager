@@ -1,0 +1,469 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Simonov AI Site Manager\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: simonov-ai-site-manager\n"
+
+#: admin/class-admin.php:76 admin/class-admin.php:428
+msgid "Copy"
+msgstr "Copia"
+
+#: admin/class-admin.php:77
+msgid "Copied ✓"
+msgstr "Copiato ✓"
+
+#: admin/class-admin.php:88 admin/class-admin.php:433
+msgid "AI Site Manager (MCP)"
+msgstr "AI Site Manager (MCP)"
+
+#: admin/class-admin.php:89
+msgid "AI Site Manager"
+msgstr "AI Site Manager"
+
+#: admin/class-admin.php:120
+msgid "Set up"
+msgstr "Configura"
+
+#: admin/class-admin.php:168
+msgid "AI Site Manager is installed."
+msgstr "AI Site Manager è installato."
+
+#: admin/class-admin.php:169
+msgid "Connect Claude, ChatGPT or another AI assistant to this site — it takes about two minutes."
+msgstr "Collega Claude, ChatGPT o un altro assistente IA a questo sito: bastano circa due minuti."
+
+#: admin/class-admin.php:172
+msgid "Connect an assistant"
+msgstr "Collega un assistente"
+
+#: admin/class-admin.php:173
+msgid "Dismiss"
+msgstr "Ignora"
+
+#: admin/class-admin.php:207
+msgid "Leave a review"
+msgstr "Lascia una recensione"
+
+#: admin/class-admin.php:208
+msgid "Report a problem"
+msgstr "Segnala un problema"
+
+#: admin/class-admin.php:209
+msgid "Maybe later"
+msgstr "Forse più tardi"
+
+#: admin/class-admin.php:210
+msgid "Do not ask again"
+msgstr "Non chiedermelo più"
+
+#: admin/class-admin.php:295
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: admin/class-admin.php:300
+msgid "Audit log cleared."
+msgstr "Registro di controllo svuotato."
+
+#: admin/class-admin.php:307
+msgid "Nothing to revoke."
+msgstr "Niente da revocare."
+
+#: admin/class-admin.php:340
+msgid "Select a user before generating a token."
+msgstr "Seleziona un utente prima di generare un token."
+
+#: admin/class-admin.php:344
+msgid "New token generated. Copy it now — it will not be shown again."
+msgstr "Nuovo token generato. Copialo ora: non verrà mostrato di nuovo."
+
+#: admin/class-admin.php:366
+msgid "Selected user is not a permitted role."
+msgstr "L'utente selezionato non ha un ruolo consentito."
+
+#: admin/class-admin.php:371
+msgid "You cannot issue a token acting as a network administrator."
+msgstr "Non puoi emettere un token agendo come amministratore di rete."
+
+#: admin/class-admin.php:375
+msgid "Selected user is not a member of this site."
+msgstr "L'utente selezionato non è membro di questo sito."
+
+#: admin/class-admin.php:434
+msgid "Free Model Context Protocol server. Connect Claude, ChatGPT and other MCP clients to manage this site's content."
+msgstr "Server Model Context Protocol gratuito. Collega Claude, ChatGPT e altri client MCP per gestire i contenuti di questo sito."
+
+#: admin/class-admin.php:436
+msgid "Connection"
+msgstr "Connessione"
+
+#: admin/class-admin.php:439
+msgid "MCP Endpoint URL"
+msgstr "URL dell'endpoint MCP"
+
+#: admin/class-admin.php:443
+msgid "Status"
+msgstr "Stato"
+
+#: admin/class-admin.php:446
+msgid "Active — ready to accept connections."
+msgstr "Attivo — pronto ad accettare connessioni."
+
+#: admin/class-admin.php:448
+msgid "Not configured — sign in from Claude (see \"Connect a client\" below), or select a user and generate a token."
+msgstr "Non configurato — accedi da Claude (vedi «Collega un client» più sotto) oppure seleziona un utente e genera un token."
+
+#: admin/class-admin.php:470
+msgid "New token generated — copy what you need now. It will not be shown again."
+msgstr "Nuovo token generato — copia ora ciò che ti serve. Non verrà mostrato di nuovo."
+
+#: admin/class-admin.php:472
+msgid "Token"
+msgstr "Token"
+
+#: admin/class-admin.php:478
+msgid "<strong>Ready-to-paste connection URL</strong> — for claude.ai custom connectors and any client that takes a single URL:"
+msgstr "<strong>URL di connessione pronto da incollare</strong> — per i connettori personalizzati di claude.ai e per qualsiasi client che accetti un solo URL:"
+
+#: admin/class-admin.php:483
+msgid "The token is part of this URL. Treat the whole URL as a password — anyone who has it controls the site as the configured user."
+msgstr "Il token fa parte di questo URL. Tratta l'intero URL come una password: chiunque lo abbia controlla il sito come l'utente configurato."
+
+#: admin/class-admin.php:485
+msgid "<strong>Claude Desktop / Claude Code config</strong> — paste into your MCP config file:"
+msgstr "<strong>Configurazione di Claude Desktop / Claude Code</strong> — incollala nel tuo file di configurazione MCP:"
+
+#: admin/class-admin.php:495
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: admin/class-admin.php:498
+msgid "Enable MCP server"
+msgstr "Abilita il server MCP"
+
+#: admin/class-admin.php:499
+msgid "Accept MCP requests"
+msgstr "Accetta richieste MCP"
+
+#: admin/class-admin.php:502
+msgid "Read-only mode"
+msgstr "Modalità sola lettura"
+
+#: admin/class-admin.php:504
+msgid "Refuse anything that changes the site"
+msgstr "Rifiuta tutto ciò che modifica il sito"
+
+#: admin/class-admin.php:506
+msgid "Only the listing and reading tools stay available; everything that creates, edits or deletes disappears from the client's tool list and is refused if called anyway. Worth switching on whenever a client is connected for research or reporting rather than for editing — the model decides which tool to call, and its context is full of text from this site that anyone could have written."
+msgstr "Restano disponibili solo gli strumenti di elenco e lettura; tutto ciò che crea, modifica o elimina scompare dall'elenco degli strumenti del client e viene rifiutato se richiamato comunque. Conviene attivarla ogni volta che un client è collegato per ricerca o report e non per modificare: il modello decide quale strumento chiamare e il suo contesto è pieno di testo di questo sito che chiunque potrebbe aver scritto."
+
+#: admin/class-admin.php:511
+msgid "Act as user"
+msgstr "Agisci come utente"
+
+#: admin/class-admin.php:518
+msgid "— select —"
+msgstr "— seleziona —"
+
+#: admin/class-admin.php:524
+msgid "All MCP actions run as this user; WordPress capabilities are enforced accordingly. Administrative capabilities (plugins, themes, users, settings, unfiltered HTML) are withheld from every MCP request, so even an administrator account only gets content work. Use the least-privileged role that covers what you need — an editor is enough for content."
+msgstr "Tutte le azioni MCP vengono eseguite come questo utente; i permessi di WordPress vengono applicati di conseguenza. I permessi amministrativi (plugin, temi, utenti, impostazioni, HTML non filtrato) sono esclusi da ogni richiesta MCP, quindi anche un account amministratore può svolgere solo lavoro sui contenuti. Usa il ruolo con meno privilegi che copra ciò che ti serve: per i contenuti basta un editor."
+
+#: admin/class-admin.php:533
+msgid "Enabled tools"
+msgstr "Strumenti abilitati"
+
+#: admin/class-admin.php:535
+msgid "Uncheck a tool to disable it entirely (it will not appear in tools/list)."
+msgstr "Deseleziona uno strumento per disabilitarlo del tutto (non comparirà in tools/list)."
+
+#. translators: 1: number of active tools, 2: total number of tools.
+#: admin/class-admin.php:540
+msgid "<strong>%1$d</strong> of <strong>%2$d</strong> tools active."
+msgstr "<strong>%1$d</strong> strumenti attivi su <strong>%2$d</strong>."
+
+#: admin/class-admin.php:548
+msgid "Select all"
+msgstr "Seleziona tutto"
+
+#: admin/class-admin.php:549
+msgid "Deselect all"
+msgstr "Deseleziona tutto"
+
+#: admin/class-admin.php:550
+msgid "Ticks the boxes below — press \"Save settings\" to apply."
+msgstr "Spunta le caselle qui sotto — premi «Salva impostazioni» per applicare."
+
+#: admin/class-admin.php:564
+msgid "Checked = <strong>enabled</strong>. Unchecked tools do not appear in <code>tools/list</code>."
+msgstr "Selezionato = <strong>abilitato</strong>. Gli strumenti deselezionati non compaiono in <code>tools/list</code>."
+
+#: admin/class-admin.php:567
+msgid "Save settings"
+msgstr "Salva impostazioni"
+
+#: admin/class-admin.php:568
+msgid "Generate / rotate token"
+msgstr "Genera / ruota token"
+
+#: admin/class-admin.php:573
+msgid "Active connections"
+msgstr "Connessioni attive"
+
+#: admin/class-admin.php:575
+msgid "No client has signed in with WordPress yet. Connections made that way appear here and can be withdrawn at any time."
+msgstr "Nessun client ha ancora effettuato l'accesso con WordPress. Le connessioni stabilite in questo modo compaiono qui e possono essere revocate in qualsiasi momento."
+
+#: admin/class-admin.php:578
+msgid "Each row is a client that signed in and was approved. Revoking drops its tokens immediately and removes its registration, so it has to sign in again from scratch. Revoke anything you do not recognise — and anything you have stopped using, since a refresh token stays valid for 180 days."
+msgstr "Ogni riga è un client che ha effettuato l'accesso ed è stato approvato. La revoca elimina subito i suoi token e rimuove la sua registrazione, quindi dovrà accedere di nuovo da zero. Revoca tutto ciò che non riconosci e tutto ciò che non usi più, perché un token di aggiornamento resta valido per 180 giorni."
+
+#: admin/class-admin.php:583 admin/class-admin.php:730
+msgid "Client"
+msgstr "Client"
+
+#: admin/class-admin.php:584
+msgid "Acts as"
+msgstr "Agisce come"
+
+#: admin/class-admin.php:585
+msgid "Access expires"
+msgstr "L'accesso scade"
+
+#: admin/class-admin.php:586
+msgid "Can renew until"
+msgstr "Rinnovabile fino al"
+
+#: admin/class-admin.php:607
+msgid "Revoke"
+msgstr "Revoca"
+
+#: admin/class-admin.php:616
+msgid "Revoke all connections"
+msgstr "Revoca tutte le connessioni"
+
+#: admin/class-admin.php:621
+msgid "Recent tool calls"
+msgstr "Chiamate recenti agli strumenti"
+
+#: admin/class-admin.php:623
+msgid "Nothing yet. Every tool a client runs is recorded here, including the ones that were refused."
+msgstr "Ancora niente. Ogni strumento eseguito da un client viene registrato qui, compresi quelli rifiutati."
+
+#. translators: %d: number of log entries shown.
+#: admin/class-admin.php:630
+msgid "The last %d calls, newest first. Capability checks decide what a connection <em>may</em> do; this is what it actually did. Only identifiers are kept — never post content, option values or passwords."
+msgstr "Le ultime %d chiamate, dalla più recente. I controlli dei permessi stabiliscono cosa una connessione <em>può</em> fare; questo è ciò che ha fatto davvero. Vengono conservati solo gli identificatori: mai contenuti degli articoli, valori delle opzioni o password."
+
+#: admin/class-admin.php:639
+msgid "When"
+msgstr "Quando"
+
+#: admin/class-admin.php:640
+msgid "Tool"
+msgstr "Strumento"
+
+#: admin/class-admin.php:641
+msgid "Result"
+msgstr "Risultato"
+
+#: admin/class-admin.php:642
+msgid "Arguments"
+msgstr "Argomenti"
+
+#: admin/class-admin.php:643
+msgid "Account"
+msgstr "Account"
+
+#: admin/class-admin.php:676
+msgid "Clear log"
+msgstr "Svuota registro"
+
+#: admin/class-admin.php:680
+msgid "Connect a client"
+msgstr "Collega un client"
+
+#: admin/class-admin.php:682
+msgid "Option A — claude.ai (recommended): sign in with WordPress"
+msgstr "Opzione A — claude.ai (consigliata): accedi con WordPress"
+
+#: admin/class-admin.php:684
+msgid "In Claude, add a custom connector and paste this <strong>full MCP endpoint URL</strong> (not just the domain — the site root is not an MCP server):"
+msgstr "In Claude, aggiungi un connettore personalizzato e incolla questo <strong>URL completo dell'endpoint MCP</strong> (non solo il dominio: la radice del sito non è un server MCP):"
+
+#: admin/class-admin.php:691
+msgid "Claude reads the URL, opens your WordPress login, you approve access once, and it connects — no token to copy or paste. Access is granted as the WordPress user who signs in."
+msgstr "Claude legge l'URL, apre il login di WordPress, approvi l'accesso una sola volta e si connette: nessun token da copiare o incollare. L'accesso viene concesso come l'utente WordPress che effettua il login."
+
+#: admin/class-admin.php:693
+msgid "Your site uses plain permalinks."
+msgstr "Il tuo sito usa i permalink semplici."
+
+#. translators: %s: URL of the Permalinks settings screen.
+#: admin/class-admin.php:698
+msgid "Set <a href=\"%s\">Settings → Permalinks</a> to any \"pretty\" option so the sign-in endpoints work."
+msgstr "Imposta in <a href=\"%s\">Impostazioni → Permalink</a> una qualsiasi opzione «parlante» perché gli endpoint di accesso funzionino."
+
+#: admin/class-admin.php:706
+msgid "Option B — token (Claude Desktop, Claude Code, scripts)"
+msgstr "Opzione B — token (Claude Desktop, Claude Code, script)"
+
+#: admin/class-admin.php:708
+msgid "Press <strong>Generate / rotate token</strong> above. The connection URL and a ready-made config appear at the top of this page, each with a Copy button."
+msgstr "Premi <strong>Genera / ruota token</strong> qui sopra. L'URL di connessione e una configurazione già pronta compaiono in cima a questa pagina, ciascuno con un pulsante Copia."
+
+#: admin/class-admin.php:717
+msgid "The client signs in, then says the server refused it"
+msgstr "Il client accede, poi dice che il server lo ha rifiutato"
+
+#: admin/class-admin.php:719
+msgid "If Claude completes the WordPress login and then reports that the server <em>rejected its request</em>, the cause is almost never this plugin. It is a filter in front of WordPress that blocks AI user agents."
+msgstr "Se Claude completa il login di WordPress e poi segnala che il server ha <em>rifiutato la sua richiesta</em>, la causa non è quasi mai questo plugin. È un filtro davanti a WordPress che blocca gli user agent delle IA."
+
+#: admin/class-admin.php:722
+msgid "The sign-in runs in <strong>your browser</strong>, so it passes. The MCP request that follows is made by the <strong>AI provider's own servers</strong>, carrying their own user agent — and that is what gets blocked. Hence the confusing \"you signed in, but then it was refused\"."
+msgstr "L'accesso avviene nel <strong>tuo browser</strong>, quindi passa. La richiesta MCP successiva è fatta dai <strong>server del fornitore di IA</strong>, con il loro user agent, ed è questa a essere bloccata. Da qui l'ambiguo «hai effettuato l'accesso, ma poi è stato rifiutato»."
+
+#: admin/class-admin.php:725
+msgid "Every provider uses <strong>separate</strong> agents for crawling and for requests a person actually asked for. Only the second kind has to be allowed:"
+msgstr "Ogni fornitore usa agenti <strong>separati</strong> per la scansione e per le richieste che una persona ha davvero fatto. Solo il secondo tipo va consentito:"
+
+#: admin/class-admin.php:731
+msgid "Needed here — allow"
+msgstr "Necessario qui — consenti"
+
+#: admin/class-admin.php:732
+msgid "Crawler — may stay blocked"
+msgstr "Crawler — può restare bloccato"
+
+#: admin/class-admin.php:742
+msgid "Allowing the user-initiated agent does <strong>not</strong> open the site to AI training crawlers. Those arrive under the other names, and you can keep blocking every one of them."
+msgstr "Consentire l'agente avviato dall'utente <strong>non</strong> apre il sito ai crawler di addestramento delle IA. Quelli arrivano con altri nomi e puoi continuare a bloccarli tutti."
+
+#: admin/class-admin.php:745
+msgid "To check this site from any machine with <code>curl</code>:"
+msgstr "Per verificare questo sito da qualsiasi computer con <code>curl</code>:"
+
+#: admin/class-admin.php:751
+msgid "<strong>200</strong> means nothing is blocking. A <strong>403</strong>, <strong>405</strong>, <strong>406</strong> or <strong>418</strong> — especially as a plain HTML error page rather than WordPress output — means the request never reached WordPress at all. Compare against the same command without the <code>-A</code> option: if that one succeeds, the user agent is the only difference, and the block is confirmed."
+msgstr "<strong>200</strong> significa che nulla lo blocca. Un <strong>403</strong>, <strong>405</strong>, <strong>406</strong> o <strong>418</strong> — soprattutto come semplice pagina di errore HTML e non come output di WordPress — significa che la richiesta non è mai arrivata a WordPress. Confronta con lo stesso comando senza l'opzione <code>-A</code>: se quello funziona, lo user agent è l'unica differenza e il blocco è confermato."
+
+#: admin/class-admin.php:754
+msgid "Where such a filter normally lives, worth checking in this order:"
+msgstr "Dove di solito si trova un filtro del genere, da controllare in quest'ordine:"
+
+#: admin/class-admin.php:756
+msgid "<strong>Your hosting control panel</strong> — an option along the lines of \"Block AI bots\", \"AI crawler protection\" or \"Anti-scraping\". If you cannot find one, ask support: on shared hosting the rule sits in the server's own nginx or Apache config, where no plugin and no <code>.htaccess</code> of yours can override it."
+msgstr "<strong>Il pannello di controllo del tuo hosting</strong> — un'opzione del tipo «Blocca i bot IA», «Protezione dai crawler IA» o «Anti-scraping». Se non ne trovi, chiedi al supporto: nell'hosting condiviso la regola sta nella configurazione nginx o Apache del server, dove nessun plugin e nessun tuo <code>.htaccess</code> può scavalcarla."
+
+#: admin/class-admin.php:757
+msgid "<strong>Cloudflare</strong> or a similar CDN — Security → Bots → \"Block AI Scrapers and Crawlers\", or a custom WAF rule matching the user agent."
+msgstr "<strong>Cloudflare</strong> o una CDN simile — Security → Bots → «Block AI Scrapers and Crawlers», oppure una regola WAF personalizzata che corrisponda allo user agent."
+
+#: admin/class-admin.php:758
+msgid "<strong>A security or AI-blocking plugin</strong> — Wordfence and friends can filter by user agent, and \"block AI\" plugins add these names by default."
+msgstr "<strong>Un plugin di sicurezza o di blocco delle IA</strong> — Wordfence e simili possono filtrare per user agent, e i plugin «blocca IA» aggiungono questi nomi per impostazione predefinita."
+
+#: admin/class-admin.php:761
+msgid "Ask for the user-initiated agent to be removed from the block list by name. Blocking it is rarely deliberate: these lists are usually copied wholesale from a published crawler list, without noticing that one entry on it is how your own integrations reach the site."
+msgstr "Chiedi che l'agente avviato dall'utente venga rimosso per nome dall'elenco di blocco. Bloccarlo raramente è voluto: questi elenchi vengono di solito copiati in blocco da un elenco pubblicato di crawler, senza accorgersi che una delle voci è il modo in cui le tue integrazioni raggiungono il sito."
+
+#. translators: %d: number of completed AI requests.
+#: admin/class-admin.php:195
+msgid "Your AI assistant has completed %d task on this site with AI Site Manager. If it saves you time, a short review on WordPress.org helps other site owners find it. If something does not work, tell us in the support forum instead — we read every thread."
+msgid_plural "Your AI assistant has completed %d tasks on this site with AI Site Manager. If it saves you time, a short review on WordPress.org helps other site owners find it. If something does not work, tell us in the support forum instead — we read every thread."
+msgstr[0] "Il tuo assistente IA ha completato %d attività su questo sito con AI Site Manager. Se ti fa risparmiare tempo, una breve recensione su WordPress.org aiuta altri proprietari di siti a trovarlo. Se qualcosa non funziona, scrivici nel forum di supporto: leggiamo ogni discussione."
+msgstr[1] "Il tuo assistente IA ha completato %d attività su questo sito con AI Site Manager. Se ti fa risparmiare tempo, una breve recensione su WordPress.org aiuta altri proprietari di siti a trovarlo. Se qualcosa non funziona, scrivici nel forum di supporto: leggiamo ogni discussione."
+
+#. translators: %d: number of removed tokens.
+#: admin/class-admin.php:315
+msgid "Connection revoked — %d token removed. The client must sign in again to reconnect."
+msgid_plural "Connection revoked — %d tokens removed. The client must sign in again to reconnect."
+msgstr[0] "Connessione revocata — %d token rimosso. Il client deve accedere di nuovo per riconnettersi."
+msgstr[1] "Connessione revocata — %d token rimossi. Il client deve accedere di nuovo per riconnettersi."
+
+#. translators: %d: number of removed tokens.
+#: admin/class-admin.php:330
+msgid "All connections revoked — %d token removed."
+msgid_plural "All connections revoked — %d tokens removed."
+msgstr[0] "Tutte le connessioni revocate — %d token rimosso."
+msgstr[1] "Tutte le connessioni revocate — %d token rimossi."
+
+#: includes/class-oauth.php:381
+msgid "Unknown OAuth client."
+msgstr "Client OAuth sconosciuto."
+
+#: includes/class-oauth.php:386
+msgid "Invalid redirect_uri for this client."
+msgstr "redirect_uri non valido per questo client."
+
+#: includes/class-oauth.php:405
+msgid "Your account is not permitted to connect an MCP client to this site."
+msgstr "Il tuo account non è autorizzato a collegare un client MCP a questo sito."
+
+#: includes/class-oauth.php:447
+msgid "An MCP client"
+msgstr "Un client MCP"
+
+#: includes/class-oauth.php:458
+msgid "an unknown destination"
+msgstr "una destinazione sconosciuta"
+
+#: includes/class-oauth.php:478
+msgid "Authorize access"
+msgstr "Autorizza l'accesso"
+
+#: includes/class-oauth.php:483
+msgid "wants to connect"
+msgstr "vuole connettersi"
+
+#: includes/class-oauth.php:485
+msgid "This will let the client read and manage your site through the Model Context Protocol."
+msgstr "Questo permetterà al client di leggere e gestire il tuo sito tramite il Model Context Protocol."
+
+#. translators: 1: user login, 2: roles
+#: includes/class-oauth.php:490
+msgid "It will act as %1$s (%2$s), limited to that account's permissions and to content work only: plugins, themes, users and settings stay out of reach even for an administrator."
+msgstr "Agirà come %1$s (%2$s), limitato ai permessi di quell'account e al solo lavoro sui contenuti: plugin, temi, utenti e impostazioni restano fuori portata anche per un amministratore."
+
+#. translators: %s: hostname the authorization code will be sent to
+#: includes/class-oauth.php:500
+msgid "Access will be sent to %s. Approve only if you recognise that address — the name above is chosen by whoever registered the client and is not verified."
+msgstr "L'accesso verrà inviato a %s. Approva solo se riconosci quell'indirizzo: il nome qui sopra è scelto da chi ha registrato il client e non è verificato."
+
+#: includes/class-oauth.php:511
+msgid "Approve"
+msgstr "Approva"
+
+#: includes/class-oauth.php:512
+msgid "Deny"
+msgstr "Nega"
+
+#: includes/class-oauth.php:516
+msgid "Signed in as"
+msgstr "Accesso effettuato come"
+
+#: includes/class-oauth.php:517
+msgid "switch account"
+msgstr "cambia account"
+
+#: includes/class-oauth.php:773
+msgid "Unnamed client"
+msgstr "Client senza nome"
+
+#: includes/class-oauth.php:776
+msgid "deleted account"
+msgstr "account eliminato"
+
+#. translators: 1: required PHP version, 2: current PHP version.
+#: simonov-ai-site-manager.php:47
+msgid "Simonov AI Site Manager requires PHP %1$s or newer. This site runs PHP %2$s."
+msgstr "Simonov AI Site Manager richiede PHP %1$s o versioni successive. Questo sito usa PHP %2$s."
+
+#. translators: 1: required WordPress version, 2: current WordPress version.
+#: simonov-ai-site-manager.php:57
+msgid "Simonov AI Site Manager requires WordPress %1$s or newer. This site runs WordPress %2$s."
+msgstr "Simonov AI Site Manager richiede WordPress %1$s o versioni successive. Questo sito usa WordPress %2$s."

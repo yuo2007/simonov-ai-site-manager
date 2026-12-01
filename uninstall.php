@@ -25,6 +25,8 @@ function wpmcp_uninstall_site() {
 		'wpmcp_oauth_tokens',
 		'wpmcp_oauth_refresh',
 		'wpmcp_audit_log',
+		'wpmcp_stats',
+		'wpmcp_notices',
 	);
 	foreach ( $options as $option ) {
 		delete_option( $option );

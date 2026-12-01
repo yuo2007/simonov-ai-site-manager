@@ -15,3 +15,4 @@ Thumbs.db
 *.swp
 node_modules
 vendor
+tools

@@ -5,9 +5,10 @@
  * token is generated).
  */
 ( function () {
+	var i18n  = window.wpmcpAdmin || { copy: 'Copy', copied: 'Copied ✓' };
 	var flash = function ( btn ) {
-		btn.textContent = 'Copied ✓';
-		setTimeout( function () { btn.textContent = 'Copy'; }, 1500 );
+		btn.textContent = i18n.copied;
+		setTimeout( function () { btn.textContent = i18n.copy; }, 1500 );
 	};
 
 	// Copy the value of the field sitting next to the button.
