@@ -23,6 +23,16 @@ for (const step of blueprint.steps) if (step.step === 'activatePlugin') step.plu
 const BLUEPRINT = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'wpmcp-smoke-')), 'blueprint.json');
 fs.writeFileSync(BLUEPRINT, JSON.stringify(blueprint));
 
+// Between WordPress releases there is no beta/RC and Playground refuses --wp=beta: skip, do not fail.
+if (WP === 'beta') {
+  const offers = await fetch('https://api.wordpress.org/core/version-check/1.7/?channel=beta')
+    .then(r => r.json()).then(d => d.offers || []).catch(() => null);
+  if (offers && !offers.some(o => /beta|rc/i.test(o.version))) {
+    console.log('SKIP  no WordPress beta or RC is offered right now (between releases)');
+    process.exit(0);
+  }
+}
+
 const results = [];
 const check = (name, ok, detail = '') => { results.push({ name, ok, detail }); console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  — ' + detail : ''}`); };
 

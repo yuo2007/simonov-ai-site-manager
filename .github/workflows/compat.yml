@@ -30,7 +30,7 @@ jobs:
         with:
           ref: ${{ github.event_name == 'schedule' && matrix.edition || github.ref }}
       - uses: actions/setup-node@v4
-        with: { node-version: '22' }
+        with: { node-version: '24' }
       - name: Smoke test
         run: node tests/smoke/run.mjs --wp=${{ matrix.wp }} --php=${{ matrix.php }}
 
