@@ -4,6 +4,8 @@
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import fs from 'node:fs';
+import os from 'node:os';
 
 const args = Object.fromEntries(process.argv.slice(2).map(a => a.replace(/^--/, '').split('=')));
 const WP = args.wp || 'latest';
@@ -14,13 +16,20 @@ const TOKEN = 'wpmcp_smoke_test_token';
 const BASE = `http://127.0.0.1:${PORT}`;
 const ENDPOINT = `${BASE}/?rest_route=/wp-mcp/v1/mcp`;
 
+// Two editions share this test: wordpress.org (simonov-ai-site-manager.php) and GitHub (wp-mcp-control.php).
+const SLUG = fs.existsSync(path.join(ROOT, 'wp-mcp-control.php')) ? 'wp-mcp-control' : 'simonov-ai-site-manager';
+const blueprint = JSON.parse(fs.readFileSync(path.join(ROOT, 'tests/smoke/blueprint.json'), 'utf8'));
+for (const step of blueprint.steps) if (step.step === 'activatePlugin') step.pluginPath = `${SLUG}/${SLUG}.php`;
+const BLUEPRINT = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'wpmcp-smoke-')), 'blueprint.json');
+fs.writeFileSync(BLUEPRINT, JSON.stringify(blueprint));
+
 const results = [];
 const check = (name, ok, detail = '') => { results.push({ name, ok, detail }); console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  — ' + detail : ''}`); };
 
 const server = spawn('npx', ['-y', '@wp-playground/cli@latest', 'server',
   `--wp=${WP}`, `--php=${PHP}`, `--port=${PORT}`,
-  `--mount=${ROOT}:/wordpress/wp-content/plugins/simonov-ai-site-manager`,
-  `--blueprint=${path.join(ROOT, 'tests/smoke/blueprint.json')}`,
+  `--mount=${ROOT}:/wordpress/wp-content/plugins/${SLUG}`,
+  `--blueprint=${BLUEPRINT}`,
 ], { shell: true, stdio: ['ignore', 'pipe', 'pipe'] });
 let log = '';
 server.stdout.on('data', d => { log += d; });
@@ -51,7 +60,7 @@ const toolJson = r => { try { return JSON.parse(r.body.result.content[0].text); 
 async function main() {
   if (!(await waitReady())) { check('playground starts', false, log.slice(-800)); return; }
   const env = await (await fetch(`${BASE}/?rest_route=/`)).json().catch(() => ({}));
-  check('playground starts', true, `WP ${WP} / PHP ${PHP}`);
+  check('playground starts', true, `WP ${WP} / PHP ${PHP} / ${SLUG}`);
 
   const unauth = await rpc('initialize', {}, { token: null });
   check('rejects request without token (401)', unauth.status === 401, `got ${unauth.status}`);
