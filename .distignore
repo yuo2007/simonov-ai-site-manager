@@ -16,4 +16,5 @@ Thumbs.db
 node_modules
 vendor
 tools
+tests
 CLAUDE.md
