@@ -69,7 +69,7 @@ async function main() {
   const info = await rpc('tools/call', { name: 'get_site_info', arguments: {} }, { session });
   check('get_site_info', info.status === 200 && !info.body?.result?.isError, info.text.slice(0, 160));
 
-  const created = await rpc('tools/call', { name: 'create_post', arguments: { title: 'Smoke test', content: '<!-- wp:paragraph --><p>Back\slash stays</p><!-- /wp:paragraph -->', status: 'draft' } }, { session });
+  const created = await rpc('tools/call', { name: 'create_post', arguments: { title: 'Smoke test', content: '<!-- wp:paragraph --><p>Back\\slash stays</p><!-- /wp:paragraph -->', status: 'draft' } }, { session });
   const cj = toolJson(created);
   const postId = cj?.id || cj?.post?.id || cj?.ID;
   check('create_post (draft)', created.status === 200 && !created.body?.result?.isError && !!postId, created.text.slice(0, 200));
@@ -79,7 +79,9 @@ async function main() {
     check('update_post', upd.status === 200 && !upd.body?.result?.isError, upd.text.slice(0, 160));
     const got = await rpc('tools/call', { name: 'get_post', arguments: { id: postId } }, { session });
     check('get_post sees update', got.text.includes('Smoke test updated'), got.text.slice(0, 160));
-    check('backslash preserved', got.text.includes('Back\\\\slash') || got.text.includes('Back\\slash'), '');
+    const gj = toolJson(got);
+    const body = String(gj?.content ?? JSON.stringify(gj));
+    check('backslash preserved', body.includes('Back\\slash') && !body.includes('Back\\\\slash'), (body.match(/Back.{0,4}slash/) || ['no match'])[0]);
   }
 
   const lp = await rpc('tools/call', { name: 'list_posts', arguments: { status: 'draft' } }, { session });
