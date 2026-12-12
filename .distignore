@@ -15,6 +15,7 @@ Thumbs.db
 *.swp
 node_modules
 vendor
-tools
-tests
+# Anchored to the root: a bare "tools" would also drop includes/tools/.
+/tools
+/tests
 CLAUDE.md
