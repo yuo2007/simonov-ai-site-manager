@@ -2,7 +2,7 @@
 Contributors: you
 Tags: mcp, ai, claude, chatgpt, automation, woocommerce, polylang
 Requires at least: 5.8
-Tested up to: 6.6
+Tested up to: 7.2
 Requires PHP: 7.0
 Stable tag: 0.8.2
 License: GPLv2 or later
