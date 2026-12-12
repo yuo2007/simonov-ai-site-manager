@@ -4,7 +4,7 @@ Tags: mcp, ai, automation, api, content-management
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 0.10.0
+Stable tag: 0.11.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -184,6 +184,15 @@ Planned next, roughly in this order. Requests and ideas are welcome in the suppo
 * Block-level editing: change, insert or remove a single block and insert patterns without rewriting the whole post.
 
 == Changelog ==
+
+= 0.11.0 =
+* New: the plugin has its own **AI Site Manager** entry in the admin menu instead of a page under Settings. Old links to the Settings page redirect, and the Plugins screen has a "Set up" link.
+* New: the settings pages are translated into Ukrainian, German, French, Spanish, Italian, Brazilian Portuguese, Dutch, Polish, Japanese and Russian. Tool descriptions sent to AI clients stay in English.
+* New: until the site is connected, a notice on the Dashboard and Plugins screens points to the setup page. It can be dismissed for good.
+* New: after 20 successful tool calls and at least 7 days of use, the plugin asks whether you would leave a review or report a problem. It can be postponed for 30 days or turned off for good.
+* Fixed: the status shows Active for sites connected only through OAuth, without a token.
+* Uninstalling now also removes the new notice and statistics options.
+* Tested up to WordPress 7.2.
 
 = 0.10.0 =
 * New: `get_seo` and `update_seo` read and set a post's SEO title, meta description, focus keyphrase, canonical URL, indexing and social sharing title, description and image. They work the same with Yoast SEO and Rank Math, so the assistant does not need to know which one the site uses. They appear only when one of the two is active.
