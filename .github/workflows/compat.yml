@@ -9,7 +9,7 @@ on:
     - cron: '0 6 * * 1'   # щопонеділка 06:00 UTC
   workflow_dispatch:
   push:
-    paths: ['includes/**', 'admin/**', 'simonov-ai-site-manager.php', 'tests/**']
+    paths: ['includes/**', 'admin/**', 'simonov-ai-site-manager.php', 'wp-mcp-control.php', 'tests/**']
 
 permissions:
   contents: read
